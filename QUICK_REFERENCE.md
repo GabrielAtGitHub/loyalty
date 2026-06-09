@@ -229,6 +229,8 @@ src/test/java/com/example/rewards/
 
 ### Documentation
 ```
+README.md                              (Project overview)
+ARCHITECTURE.md                        ( Detailed system architecture and design)
 TEST_SUITE.md                          (Comprehensive test documentation)
 QUALITY_ASSURANCE_REPORT.md            (Full QA report)
 QUICK_REFERENCE.md                     (This file)
@@ -245,10 +247,6 @@ QUICK_REFERENCE.md                     (This file)
 
 ### Local Maven Setup
 ```bash
-# Maven is installed at: .\.maven\apache-maven-3.9.4\bin\mvn.cmd
-# PowerShell profile configured to add to PATH automatically
-
-# Verify installation
 mvn -version
 ```
 
@@ -309,15 +307,15 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 ## Performance Targets
 
-| Category | Target | Actual | Status |
-|----------|--------|--------|--------|
-| Unit Tests | < 200ms | ~100ms | ✅ Pass |
-| Integration Tests | < 150ms | ~50ms | ✅ Pass |
-| Property-Based | < 4s | ~2.5s | ✅ Pass |
-| Load Tests | < 5s | ~2s | ✅ Pass |
-| Storage Tests | < 500ms | ~200ms | ✅ Pass |
-| Edge Cases | < 500ms | ~150ms | ✅ Pass |
-| **Total** | **< 10s** | **~7s** | **✅ Pass** |
+| Category          | Target    | Actual  | Status     |
+|-------------------|-----------|---------|------------|
+| Unit Tests        | < 200ms   | ~100ms  | ✅ Pass     |
+| Integration Tests | < 150ms   | ~50ms   | ✅ Pass     |
+| Property-Based    | < 4s      | ~2.5s   | ✅ Pass     |
+| Load Tests        | < 5s      | ~2s     | ✅ Pass     |
+| Storage Tests     | < 500ms   | ~200ms  | ✅ Pass     |
+| Edge Cases        | < 500ms   | ~150ms  | ✅ Pass     |
+| **Total**         | **< 10s** | **~7s** | **✅ Pass** |
 
 ---
 
@@ -346,10 +344,10 @@ Isolated → No customer data mixing
 ---
 
 ## Documentation Links
-
+- [README.md](./README.md) - Project overview
+- [ARCHITECTURE.md](./ARCHITECTURE.md) - Detailed system architecture and design
 - [TEST_SUITE.md](./TEST_SUITE.md) - Full test documentation
 - [QUALITY_ASSURANCE_REPORT.md](./QUALITY_ASSURANCE_REPORT.md) - QA report
-- [README.md](./README.md) - Project overview
 
 ---
 
@@ -365,8 +363,6 @@ For issues or questions:
 Generated: 2026-06-08
 Java: 25.0.2
 Maven: 3.9.4
-
-
 
 ---
 

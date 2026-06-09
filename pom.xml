@@ -51,7 +51,7 @@
       <groupId>org.assertj</groupId>
       <artifactId>assertj-core</artifactId>
       <version>3.24.1</version>
-      <!--scope>test</scope-->
+      <scope>test</scope>
     </dependency>
   </dependencies>
 
@@ -71,7 +71,8 @@
         <artifactId>exec-maven-plugin</artifactId>
         <version>3.1.0</version>
         <configuration>
-          <mainClass>com.example.rewards.App</mainClass>
+          <!--mainClass>com.example.rewards.App</mainClass-->
+          <mainClass>com.example.rewards.console.ConsoleUI</mainClass>
         </configuration>
       </plugin>
 
@@ -79,8 +80,18 @@
       <plugin>
         <groupId>org.pitest</groupId>
         <artifactId>pitest-maven</artifactId>
-        <version>1.14.2</version>
+        <version>1.25.3</version>
+
+        <dependencies>
+          <dependency>
+            <groupId>org.pitest</groupId>
+            <artifactId>pitest-junit5-plugin</artifactId>
+            <version>1.2.1</version>
+          </dependency>
+        </dependencies>
+
         <configuration>
+          <testPlugin>junit5</testPlugin>
           <targetClasses>
             <param>com.example.rewards.domain.*</param>
             <param>com.example.rewards.storage.*</param>
@@ -99,6 +110,28 @@
             <mutator>DEFAULTS</mutator>
           </mutators>
         </configuration>
+      </plugin>
+
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>0.8.13</version>
+
+        <executions>
+          <execution>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+          </execution>
+
+          <execution>
+            <id>report</id>
+            <phase>test</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+          </execution>
+        </executions>
       </plugin>
     </plugins>
   </build>

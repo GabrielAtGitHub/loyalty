@@ -266,15 +266,15 @@ RocksDB tests gracefully skip if native library unavailable.
 
 ## Execution Time
 
-| Category | Count | Time |
-|----------|-------|------|
-| Unit Tests | 7 | ~100ms |
-| Integration Tests | 5 | ~50ms |
-| Property-Based Tests | 9 | ~2500ms |
-| Load Tests | 5 | ~2000ms |
-| Storage Provider Tests | 2 | ~200ms |
-| Edge Case Tests | 10 | ~150ms |
-| **Total** | **38** | **~7s** |
+| Category               | Count  | Time    |
+|------------------------|--------|---------|
+| Unit Tests             | 7      | ~100ms  |
+| Integration Tests      | 5      | ~50ms   |
+| Property-Based Tests   | 9      | ~2500ms |
+| Load Tests             | 5      | ~2000ms |
+| Storage Provider Tests | 2      | ~200ms  |
+| Edge Case Tests        | 10     | ~150ms  |
+| **Total**              | **38** | **~7s** |
 
 ---
 
