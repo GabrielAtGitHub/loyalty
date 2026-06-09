@@ -32,8 +32,10 @@ RewardBucket(long points, Instant earnedAt)
 
 Why this design?
 
-- Buckets represent *atomic earning units*  
-- FIFO redemption becomes trivial  
+- Buckets represent *atomic earning units*
+  - The transformation from UDS to points was simplified by directly using points. A business layer using the API could handle the conversion from UDS to points, allowing the rewards engine to focus solely on points management.
+- FIFO redemption becomes trivial
+  - Without guaranteeing redemption and expiration ordering, the logic would be complex and error‑prone. With buckets, we can simply consume from the oldest bucket until the redemption amount is satisfied. 
 - Expiration is a pure timestamp comparison  
 - No mutable balance fields → no drift, no race conditions  
 
